@@ -24,6 +24,6 @@ jobs:
       - name: Configure git
         uses: smartlyio/github-actions@git-init-userinfo-v1
       - name: Release flow
-        uses: smartlyio/github-actions@git-init-userinfo-v1
+        uses: smartlyio/github-actions@release-action-node-v1
         with:
           token: "${{ secrets.GITHUB_TOKEN }}"
