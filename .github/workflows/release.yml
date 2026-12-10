@@ -22,8 +22,8 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
       - name: Configure git
-        uses: smartlyio/github-actions@1d6509aa0e60a0d61b1594511b1f7278f8db5822 # git-init-userinfo-v1.0.1
+        uses: smartlyio/github-actions@4ef49912877febb62867891d42a1205190fb2ab0 # git-init-userinfo-v1.0.1
       - name: Release flow
-        uses: smartlyio/github-actions@b5b9a019a4172a71033ffe8be0564f5e19aa6fb1 # release-action-node-v1.1.5
+        uses: smartlyio/github-actions@ac9cc7e148b55d6c88641ea387ab6d2860ba5c3e # release-action-node-v1.1.5
         with:
           token: "${{ secrets.GITHUB_TOKEN }}"
